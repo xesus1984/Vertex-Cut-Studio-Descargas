@@ -1,5 +1,15 @@
 # Versiones de Vertex Cut Studio
 
+## 1.22.0 · 2 de enero de 2027
+
+- **Cambiar de tamaño con el ratón**: las esquinas conservan la proporción; los puntos del centro cambian sólo el ancho o sólo el alto. Con Mayús se hace lo contrario.
+- **Flechas en las medidas**: ancho, alto, lugar en la hoja y giro. Se elige cuánto cambia cada flecha (0.1, 0.5 o 1 cm) y se pueden dejar presionadas. Los demás campos de número también tienen flechitas.
+- Un círculo estirado de un lado pasa a ser óvalo, y su línea de corte también.
+- Un diseño girado crece hacia el lado que se arrastra, sin moverse del lado contrario.
+- La imagen de relleno conserva su lugar cuando la forma cambia de tamaño.
+
+![Un círculo estirado a óvalo, con su línea de corte y las flechas de medidas](imagenes/medidas.png)
+
 ## 1.21.0 · 28 de diciembre de 2026
 
 - **Respaldo completo en un clic** (Ayuda › Respaldo completo): proyectos, materiales, clientes, plantillas y calibración en un solo archivo. Sirve para cambiar de computadora. Antes de recuperar uno, se guarda lo que tiene.

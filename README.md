@@ -10,6 +10,7 @@
 
 - **Convierte imágenes en stickers.** Quita el fondo liso, pone el borde y saca la línea de corte.
 - **Acomoda la hoja.** Junta los diseños por su forma para gastar menos material.
+- **Cambia el tamaño fácil.** Con el ratón o con flechas de 0.1, 0.5 o 1 cm; la línea de corte sigue a la forma.
 - **Imprime con marcas de registro.** La máquina las lee y corta donde debe.
 - **Manda el corte** por cable USB o en una memoria USB.
 - **Abre sus archivos:** PNG, JPG, SVG, DXF, PDF, AI y Silhouette Studio (.studio3).
@@ -21,6 +22,7 @@
 |---|---|
 | **De imagen a sticker**<br>![Ventana para crear stickers](imagenes/stickers.png) | **Impresión a tamaño real**<br>![Ventana de impresión](imagenes/imprimir.png) |
 | **Corte en una sola pieza**<br>![Una línea de corte alrededor de tres dibujos](imagenes/una-pieza.png) | **Materiales y existencias**<br>![Pestaña de materiales](imagenes/materiales.png) |
+| **Medidas con flechas y corte en óvalo**<br>![Un círculo estirado a óvalo con su línea de corte](imagenes/medidas.png) | |
 
 ## Qué necesita
 
